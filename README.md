@@ -1,6 +1,6 @@
 # TodoListApp
 
-A simple To-Do List app built for a machine-coding round.
+A simple To-Do List app.
 
 ## Features
 - Add tasks
